@@ -1,0 +1,13 @@
+{
+  "sha": "0123456789abcdef0123456789abcdef01234567",
+  "base_sha": "abcdefabcdefabcdefabcdefabcdefabcdefabcd",
+  "branch": "main",
+  "committed_at": "2026-12-17T00:00:00Z",
+  "files": [
+    {
+      "path": "internal/api/orders.go",
+      "status": "modified"
+    }
+  ],
+  "diff_gzip_base64": "H4sIAAAAAAAAA0vOzyvOz0nVy8lPTlVwzy0pSi0pTUnVAwBG0g4PDgAAAA=="
+}
