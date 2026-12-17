@@ -1,0 +1,11 @@
+# Стадия docs стоит после test в полном файле заказчика.
+# needs: [test] заказчик добавляет сам, если стадия test есть.
+# Пример не содержит needs, чтобы он был валиден в репозитории без стадии test.
+docs:
+  stage: docs
+  image: daas-ci-runner:local
+  allow_failure: true
+  rules:
+    - if: $CI_COMMIT_BRANCH == $DAAS_TARGET_BRANCH
+  script:
+    - daas-ci-runner update
